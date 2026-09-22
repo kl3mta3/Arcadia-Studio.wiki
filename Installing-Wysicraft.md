@@ -11,7 +11,7 @@ Both contain the same editor. The editor bundles its own .NET runtime, so you do
 
 ## Installer
 
-1. Run `WYSICRAFT-1.2.0-Setup.exe`. It installs for your Windows user only and doesn't need administrator rights.
+1. Run `WYSICRAFT-Setup.exe`. It installs for your Windows user only and doesn't need administrator rights.
 2. Choose your options: **Create a desktop shortcut** (off by default) and **Register WYSICRAFT project files with this app** (on by default, so `.wysicraftproj` files open in Wysicraft).
 3. Launch **WYSICRAFT** from the Start menu.
 
