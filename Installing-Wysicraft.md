@@ -4,8 +4,8 @@
 
 | Download | Use it when |
 | --- | --- |
-| `WYSICRAFT-1.2.0-Setup.exe` | You want a normal Windows install with a Start-menu shortcut and `.wysicraftproj` files that open on double-click. |
-| `WYSICRAFT-1.2.0-win-x64.zip` | You want a portable copy you can run from any folder, with no installation. |
+| `WYSICRAFT-Setup.exe` | You want a normal Windows install with a Start-menu shortcut and `.wysicraftproj` files that open on double-click. |
+| `WYSICRAFT-win-x64.zip` | You want a portable copy you can run from any folder, with no installation. |
 
 Both contain the same editor. The editor bundles its own .NET runtime, so you don't need to install .NET.
 
