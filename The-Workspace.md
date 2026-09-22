@@ -1,6 +1,6 @@
 # The workspace
 
-![The WYSICRAFT editor](images/editor-overview.png)
+![The Wysicraft editor](images/editor-overview.png)
 
 ## Layout
 
@@ -25,7 +25,7 @@ Every panel can be rearranged:
 - **Close button:** hides the panel. Bring it back from **View → Panels**.
 - **View → Reset panel layout** restores the default arrangement. It never changes your project or script text.
 
-Your arrangement is saved when you close WYSICRAFT and restored next time. It's a per-user preference, separate from projects. (Version 1.2 starts once with a fresh default layout, with a shorter Output panel and wider left panels.)
+Your arrangement is saved when you close Wysicraft and restored next time. It's a per-user preference, separate from projects. (Version 1.2 starts once with a fresh default layout, with a shorter Output panel and wider left panels.)
 
 ## Toolbar
 
@@ -58,4 +58,4 @@ Text fields update the canvas as you type valid values. An invalid value turns t
 
 ## Output panel
 
-Output lists what WYSICRAFT did: saves, exports, validation errors, attach and detach reports, and errors. Validation opens this panel automatically. The last message also appears in the status bar.
+Output lists what Wysicraft did: saves, exports, validation errors, attach and detach reports, and errors. Validation opens this panel automatically. The last message also appears in the status bar.

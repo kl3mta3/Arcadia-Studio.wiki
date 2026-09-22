@@ -6,7 +6,7 @@ Wysicraft is a Windows app for designing Minecraft screens (menus, dashboards, c
 
 ## Start here
 
-1. [[Installing Wysicraft|Installing-Wysicraft]]: download, install and first launch.
+1. [[Installing Wysicraft|Installing-WYSICRAFT]]: download, install and first launch.
 2. [[Quick start tutorial|Quick-Start-Tutorial]]: build a working screen in about ten minutes.
 3. [[The workspace|The-Workspace]]: find your way around the window.
 

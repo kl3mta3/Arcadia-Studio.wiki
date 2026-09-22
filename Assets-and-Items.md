@@ -19,7 +19,7 @@ You can also **drag an image** onto the canvas to create an Image control there.
 
 Scripts that build image paths from pieces can't be detected by **Find uses**. Check your scripts before deleting an image that looks unused.
 
-**Where images live:** `assets/<project_id>/textures/gui/<control_type>/<name>.png`, referenced as `<project_id>:textures/gui/<control_type>/<name>.png`. WYSICRAFT manages these paths for you, and they update automatically if you change the project Id. Minecraft resource packs can override them.
+**Where images live:** `assets/<project_id>/textures/gui/<control_type>/<name>.png`, referenced as `<project_id>:textures/gui/<control_type>/<name>.png`. Wysicraft manages these paths for you, and they update automatically if you change the project Id. Minecraft resource packs can override them.
 
 **Limits:** PNG only, up to 8192 × 8192 pixels and 32 MiB each, 256 MiB per project. The editor may show a smaller preview of large images; exports keep the originals.
 
@@ -34,7 +34,7 @@ Scripts that build image paths from pieces can't be detected by **Find uses**. C
 
 ### Where the list comes from
 
-- WYSICRAFT reads your installed **Minecraft 1.21.1 client** automatically when it can find it (the standard launcher, or WYSICRAFT's own test instance).
+- Wysicraft reads your installed **Minecraft 1.21.1 client** automatically when it can find it (the standard launcher, or Wysicraft's own test instance).
 - **Load Minecraft / mod JAR** adds items from another client or mod JAR.
 - For the exact list of registered items, **including modded items**, start a [[Minecraft test|Testing-in-Minecraft]] once, then click **Read test items**. It also reads textures from the test instance's mods folder.
 

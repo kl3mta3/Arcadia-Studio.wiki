@@ -60,7 +60,7 @@ Click **Validate** and fix the errors listed in Output. Common causes: an action
 They've used up the per-player script time budget; it refills within seconds, and the server log mentions throttling. Make scripts lighter, or raise the event's cooldown.
 
 **My AI assistant can't connect.**
-The assistant must run on this computer and support MCP over HTTP. After restarting WYSICRAFT or the MCP server, copy the new configuration: the port and token change every time. See [[AI assistants (MCP)|MCP-and-AI-Assistants]].
+The assistant must run on this computer and support MCP over HTTP. After restarting Wysicraft or the MCP server, copy the new configuration: the port and token change every time. See [[AI assistants (MCP)|MCP-and-AI-Assistants]].
 
 **The editor crashed.**
 Reopen it and use **File → Recover unsaved project…**. A crash log is saved in `%LOCALAPPDATA%\WYSICRAFT\Logs`.
@@ -68,7 +68,7 @@ Reopen it and use **File → Recover unsaved project…**. A crash log is saved 
 **The panels are in a mess.**
 **View → Reset panel layout**. It doesn't touch your project.
 
-## Where WYSICRAFT keeps things
+## Where Wysicraft keeps things
 
 | What | Where |
 | --- | --- |

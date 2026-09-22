@@ -1,8 +1,8 @@
 # AI assistants (MCP)
 
-WYSICRAFT can let an AI assistant such as **Claude**, **ChatGPT** or another app that supports **MCP** look at your open project and change it: add controls, write scripts, run Preview, export, and more. You can watch every change appear on the canvas, and **Undo** works on them like your own edits.
+Wysicraft can let an AI assistant such as **Claude**, **ChatGPT** or another app that supports **MCP** look at your open project and change it: add controls, write scripts, run Preview, export, and more. You can watch every change appear on the canvas, and **Undo** works on them like your own edits.
 
-MCP (Model Context Protocol) is a standard way for AI apps to use tools. WYSICRAFT includes an MCP server, so there's nothing else to install.
+MCP (Model Context Protocol) is a standard way for AI apps to use tools. Wysicraft includes an MCP server, so there's nothing else to install.
 
 ## Before you start
 
@@ -15,7 +15,7 @@ Examples include Claude Desktop, Claude Code and other MCP-capable desktop tools
 
 ## Step by step
 
-1. In WYSICRAFT, click the blue **Start MCP server** button in the toolbar.
+1. In Wysicraft, click the blue **Start MCP server** button in the toolbar.
 2. A window opens with the connection details. Click **Copy connection config**.
 3. Open your AI app's MCP or connector settings and paste the configuration as a new server. The exact place differs between apps; look for "MCP servers", "Connectors" or "Tools". The pasted text looks like this, with your own port and token:
 
@@ -31,9 +31,9 @@ Examples include Claude Desktop, Claude Code and other MCP-capable desktop tools
    }
    ```
 
-4. Back in WYSICRAFT, click **Check connection** to confirm the server responds. Once your AI app connects, its name appears in the window under recently connected clients.
+4. Back in Wysicraft, click **Check connection** to confirm the server responds. Once your AI app connects, its name appears in the window under recently connected clients.
 5. Ask your assistant for something, for example:
-   - "Look at my WYSICRAFT project and add a Close button in the top-right corner that closes the screen."
+   - "Look at my Wysicraft project and add a Close button in the top-right corner that closes the screen."
    - "Make a shop screen with an item list and a Buy button that runs a server script."
    - "Validate the project and fix any errors."
 
@@ -41,10 +41,10 @@ When it's running, the toolbar button turns green and says **MCP running – con
 
 ## Things to know
 
-- **A new token every time.** Each start uses a new port and access token. After restarting WYSICRAFT or the MCP server, copy the new configuration into your AI app again.
-- **Closing the connection window keeps the server running.** Use **Stop MCP server** in that window to disconnect. Closing WYSICRAFT also stops it.
+- **A new token every time.** Each start uses a new port and access token. After restarting Wysicraft or the MCP server, copy the new configuration into your AI app again.
+- **Closing the connection window keeps the server running.** Use **Stop MCP server** in that window to disconnect. Closing Wysicraft also stops it.
 - **Keep the token private.** Anyone with it can read and edit your open project, including server scripts. It only works on your computer, and web pages can't use it.
-- **Your project, your call.** The assistant edits the project that's open in WYSICRAFT. It saves only when asked (or when you press Save). Every change can be undone.
+- **Your project, your call.** The assistant edits the project that's open in Wysicraft. It saves only when asked (or when you press Save). Every change can be undone.
 - **Finish what you're doing first.** If you're mid-drag or typing in a field when the assistant makes a change, it asks the assistant to wait.
 
 ## What the assistant can do (reference)

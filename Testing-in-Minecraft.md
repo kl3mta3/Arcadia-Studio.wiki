@@ -5,7 +5,7 @@ The **Minecraft test** (toolbar, Ctrl+F5, or **Project → Test in Minecraft**) 
 ## First run
 
 1. Click **Minecraft test**.
-2. If Java 21 isn't found automatically, choose its folder. (WYSICRAFT checks the real Java version; other versions are ignored.)
+2. If Java 21 isn't found automatically, choose its folder. (Wysicraft checks the real Java version; other versions are ignored.)
 3. Click **Start editor test**.
 
 The first launch downloads Minecraft, NeoForge and dependencies and compiles the runtime. Allow **several minutes** and **several GB** of disk space. Later launches reuse everything and start much faster.
