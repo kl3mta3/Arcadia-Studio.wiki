@@ -57,7 +57,7 @@ When it's running, the toolbar button turns green and says **MCP running – con
 | `undo`, `redo` | Undo or redo |
 | `validate_project` | List validation errors |
 | `save_project`, `save_project_as` | Save the project file |
-| `export_project` | Export a JAR, installation ZIP, portable pack or KubeJS files (to `%LOCALAPPDATA%\WYSICRAFT\McpExports`) |
+| `export_project` | Export a JAR, installation ZIP, portable pack or KubeJS files (to `%LOCALAPPDATA%\Wysicraft\McpExports`) |
 | `import_asset` | Import a PNG from your computer |
 | `preview_control` | Open Preview, fire an event, capture a screenshot, close |
 | `minecraft_test_control`, `get_test_status` | Start, apply, open/close, run commands in, and stop the Minecraft test, and read its logs |

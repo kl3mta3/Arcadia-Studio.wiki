@@ -46,7 +46,7 @@ The text on the right shows the zoom, for example `Zoom 100% • 1 GUI pixel = 2
 - **Edit:** Undo, Redo, Cut, Copy, Paste, Duplicate, Delete, Select all, Group, Ungroup, Isolate group, Attach to panel, Detach from panel, Lock / unlock selection, Bring forward, Send backward, and the **Arrange** submenu.
 - **View:** Panels, Reset panel layout, zoom commands, Show grid, Snap to grid, Keyboard shortcuts….
 - **Project:** Preview, Test in Minecraft, Validate, Screen settings, Project settings…, Import texture…, MCP server (AI assistants)….
-- **Help:** Script API and snippets, Keyboard shortcuts…, About WYSICRAFT.
+- **Help:** Script API and snippets, Keyboard shortcuts…, About Wysicraft.
 
 All of these can be given your own shortcuts. See [[Keyboard shortcuts|Keyboard-Shortcuts]].
 

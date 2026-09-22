@@ -63,7 +63,7 @@ They've used up the per-player script time budget; it refills within seconds, an
 The assistant must run on this computer and support MCP over HTTP. After restarting Wysicraft or the MCP server, copy the new configuration: the port and token change every time. See [[AI assistants (MCP)|MCP-and-AI-Assistants]].
 
 **The editor crashed.**
-Reopen it and use **File → Recover unsaved project…**. A crash log is saved in `%LOCALAPPDATA%\WYSICRAFT\Logs`.
+Reopen it and use **File → Recover unsaved project…**. A crash log is saved in `%LOCALAPPDATA%\Wysicraft\Logs`.
 
 **The panels are in a mess.**
 **View → Reset panel layout**. It doesn't touch your project.
@@ -72,9 +72,9 @@ Reopen it and use **File → Recover unsaved project…**. A crash log is saved 
 
 | What | Where |
 | --- | --- |
-| Recovery drafts | `%LOCALAPPDATA%\WYSICRAFT\Recovery` |
-| Crash logs | `%LOCALAPPDATA%\WYSICRAFT\Logs` |
-| Panel layout | `%LOCALAPPDATA%\WYSICRAFT\workspace-layout-2.xml` |
-| Keyboard shortcuts | `%LOCALAPPDATA%\WYSICRAFT\keybindings.json` |
-| Minecraft test instance | `%LOCALAPPDATA%\WYSICRAFT\MinecraftTest\1.21.1` |
-| MCP exports | `%LOCALAPPDATA%\WYSICRAFT\McpExports` |
+| Recovery drafts | `%LOCALAPPDATA%\Wysicraft\Recovery` |
+| Crash logs | `%LOCALAPPDATA%\Wysicraft\Logs` |
+| Panel layout | `%LOCALAPPDATA%\Wysicraft\workspace-layout-2.xml` |
+| Keyboard shortcuts | `%LOCALAPPDATA%\Wysicraft\keybindings.json` |
+| Minecraft test instance | `%LOCALAPPDATA%\Wysicraft\MinecraftTest\1.21.1` |
+| MCP exports | `%LOCALAPPDATA%\Wysicraft\McpExports` |

@@ -26,7 +26,7 @@ Project files contain your **server script source**. Only share them with people
 
 ## Recovering unsaved work
 
-Every 30 seconds, changed work is saved to a separate recovery draft in `%LOCALAPPDATA%\WYSICRAFT\Recovery`, including unsaved text in the script editor. Autosave never overwrites your real project file, and it runs in the background so the editor doesn't pause.
+Every 30 seconds, changed work is saved to a separate recovery draft in `%LOCALAPPDATA%\Wysicraft\Recovery`, including unsaved text in the script editor. Autosave never overwrites your real project file, and it runs in the background so the editor doesn't pause.
 
 After a crash or power loss, choose **File → Recover unsaved project…**, pick the draft, then **Save as** to keep it. Drafts from other Wysicraft windows that are still open aren't listed. Saving normally, or choosing not to save, removes the draft.
 

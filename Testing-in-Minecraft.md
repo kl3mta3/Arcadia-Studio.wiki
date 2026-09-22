@@ -10,7 +10,7 @@ The **Minecraft test** (toolbar, Ctrl+F5, or **Project → Test in Minecraft**) 
 
 The first launch downloads Minecraft, NeoForge and dependencies and compiles the runtime. Allow **several minutes** and **several GB** of disk space. Later launches reuse everything and start much faster.
 
-Minecraft opens in its own window with a small creative superflat world called **WYSICRAFT Test** (no mobs, weather or day/night cycle). Your screen doesn't open by itself.
+Minecraft opens in its own window with a small creative superflat world called **Wysicraft Test** (no mobs, weather or day/night cycle). Your screen doesn't open by itself.
 
 If you're using the portable ZIP, keep the `TestEnvironment` folder beside `Designer`.
 
@@ -22,7 +22,7 @@ If you're using the portable ZIP, keep the `TestEnvironment` folder beside `Desi
 | **F7** | Runs `.close` |
 | **F8** | Opens a test-control screen with Open and Close buttons. On your project screen, F8 shows or hides **Reset** and **.close** in the corner. |
 
-Remap them under **Options → Controls → Key Binds → WYSICRAFT Test**. These controls belong to the test only and aren't exported.
+Remap them under **Options → Controls → Key Binds → Wysicraft Test**. These controls belong to the test only and aren't exported.
 
 ## The test window
 
@@ -58,7 +58,7 @@ The mod that provides the command must be in the test instance's `run/mods` fold
 
 ## Where things are kept
 
-The test instance lives in `%LOCALAPPDATA%\WYSICRAFT\MinecraftTest\1.21.1`. The world is reused across projects; only your project's files are replaced when you switch. Stop the test before switching projects.
+The test instance lives in `%LOCALAPPDATA%\Wysicraft\MinecraftTest\1.21.1`. The world is reused across projects; only your project's files are replaced when you switch. Stop the test before switching projects.
 
 ## Script support in the test
 

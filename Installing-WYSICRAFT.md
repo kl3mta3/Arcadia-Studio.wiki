@@ -4,16 +4,16 @@
 
 | Download | Use it when |
 | --- | --- |
-| `WYSICRAFT-1.2.0-Setup.exe` | You want a normal Windows install with a Start-menu shortcut and `.wysicraftproj` files that open on double-click. |
-| `WYSICRAFT-1.2.0-win-x64.zip` | You want a portable copy you can run from any folder, with no installation. |
+| `Wysicraft-1.2.0-Setup.exe` | You want a normal Windows install with a Start-menu shortcut and `.wysicraftproj` files that open on double-click. |
+| `Wysicraft-1.2.0-win-x64.zip` | You want a portable copy you can run from any folder, with no installation. |
 
 Both contain the same editor. The editor bundles its own .NET runtime, so you don't need to install .NET.
 
 ## Installer
 
-1. Run `WYSICRAFT-1.2.0-Setup.exe`. It installs for your Windows user only and doesn't need administrator rights.
-2. Choose your options: **Create a desktop shortcut** (off by default) and **Register WYSICRAFT project files with this app** (on by default, so `.wysicraftproj` files open in Wysicraft).
-3. Launch **WYSICRAFT** from the Start menu.
+1. Run `Wysicraft-1.2.0-Setup.exe`. It installs for your Windows user only and doesn't need administrator rights.
+2. Choose your options: **Create a desktop shortcut** (off by default) and **Register Wysicraft project files with this app** (on by default, so `.wysicraftproj` files open in Wysicraft).
+3. Launch **Wysicraft** from the Start menu.
 
 To upgrade, run a newer installer over the old one. Uninstalling removes the application but keeps your projects, recovery drafts, workspace layout, keyboard shortcuts and downloaded Minecraft test files. Keep your projects outside the installation folder.
 

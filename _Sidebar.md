@@ -1,7 +1,7 @@
 **[[Home|Home]]**
 
 **Getting started**
-- [[Installing|Installing-WYSICRAFT]]
+- [[Installing|Installing-Wysicraft]]
 - [[Quick start|Quick-Start-Tutorial]]
 - [[The workspace|The-Workspace]]
 
