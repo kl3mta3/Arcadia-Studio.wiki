@@ -6,7 +6,7 @@ Open the **Components** tab (top left, or **View → Panels → Components**).
 
 ## Built-in starters
 
-Pick a starter and click **Add to screen**. Wysicraft saves an editable source copy and places an instance, in one Undo step.
+Pick a starter and click **Add to screen**. Arcadia Studio saves an editable source copy and places an instance, in one Undo step.
 
 | Starter | Contains |
 | --- | --- |
@@ -41,7 +41,7 @@ Select any control in an instance to see **Component** options in Properties:
 | **Detach** | Turns the instance into ordinary controls, no longer linked. |
 | **Edit source** | Jumps to the source. |
 
-Wysicraft notices local changes you made to an instance (text, colors, sizes, events) and keeps them when updating. Controls added to the source appear in instances; controls removed from the source are removed from instances.
+Arcadia Studio notices local changes you made to an instance (text, colors, sizes, events) and keeps them when updating. Controls added to the source appear in instances; controls removed from the source are removed from instances.
 
 ## Good to know
 
@@ -51,3 +51,4 @@ Wysicraft notices local changes you made to an instance (text, colors, sizes, ev
 - Renaming controls inside an instance requires detaching it first.
 - Ordinary copy/duplicate makes independent controls; use **Place instance** for another linked copy.
 - Exports contain the placed controls only. Sources and link data stay in your project file, and players need nothing extra. **Update instances before exporting** to include the latest source changes.
+- Web and desktop exports also carry each component itself, so a script can [[spawn it while the game runs|Scripting]] (`ctx.ui.spawn('badge', x, y)`). A spawned copy comes from the component as it is, without any placed instance's overrides. Minecraft packs leave components out.

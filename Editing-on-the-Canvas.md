@@ -40,11 +40,11 @@ A selected control shows **eight handles**, on the corners and edge midpoints.
 | Duplicate | Ctrl+D (or the Duplicate button in Layers) |
 | Delete | Delete |
 
-Copies get new unique IDs. Links between the copied controls (for example a button's action that targets a copied label) are updated to point at the copies. Copying a panel includes everything inside it, and groups are preserved.
+New controls and copies get simple numbered IDs: `button1`, `button2`, `label1`, and a copy of `play` becomes `play1`. Links between the copied controls (for example a button's action that targets a copied label) are updated to point at the copies. Copying a panel includes everything inside it, and groups are preserved.
 
 ## Undo and redo
 
-**Ctrl+Z** and **Ctrl+Y**. Wysicraft keeps the last 200 steps. A drag, a resize, a batch of nudges, or a whole command such as Attach or Arrange counts as one step. Text fields have their own undo while you're typing in them.
+**Ctrl+Z** and **Ctrl+Y**. Arcadia Studio keeps the last 200 steps. A drag, a resize, a batch of nudges, or a whole command such as Attach or Arrange counts as one step. Text fields have their own undo while you're typing in them.
 
 ## Zoom
 
@@ -68,4 +68,4 @@ Lock a control you don't want to bump by accident, such as a background panel:
 
 ## Right-click menu
 
-Right-clicking a control offers: Isolate group, Select, Group selected, Ungroup, Duplicate, Bring forward, Send backward, Hide/Show, Lock/Unlock, Delete, **Arrange**, **Attach to panel** and **Detach from panel**. Items show their shortcuts.
+Right-clicking a control (on the canvas or in Layers) offers: Isolate group, Select, Group selected, Ungroup, Duplicate, Rename…, Hide/Show, Lock/Unlock, Delete, then **Arrange** (Bring to front, Bring forward, Send backward, Send to back), **Align** (see [[Align and distribute|Align-and-Distribute]]), **Attach to panel** and **Detach from panel**. Images and sprites also have **Edit in pixel editor…** (or **Draw in pixel editor…** when they have no picture yet), and sprites **Sprite sheet editor…**. Items show their shortcuts.

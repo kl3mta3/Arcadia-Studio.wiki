@@ -12,7 +12,24 @@ An **event** is something that happens, such as a click, typing or the screen op
 | Slider, Dropdown | `value_changed` |
 | Item List | `item_click`, `item_primary`, `item_secondary` (value = row index) |
 | Every control | `hover`, `mouse_enter`, `mouse_leave` (client only, at most 4 per second) |
-| Screen | `open`, `close` |
+| Screen | `open`, `close`, `tick`, `key` (tick and key are client only) |
+
+## Timers and keys
+
+Two screen events make games, clocks and animations possible without any hover tricks:
+
+- **`tick`** runs on the player's screen every few milliseconds while the screen is open. Set how often with **Tick interval (ms)** in Screen settings (50–60000; 0 turns it off). If a run is still going when the next one is due, the next one waits.
+- **`key`** runs on the player's screen for each key pressed while no text box is being typed in. A script receives the key's name as `ctx.value`: `a`–`z`, `0`–`9` (number row and keypad), `space`, `enter`, `tab`, `backspace`, `left`, `right`, `up`, `down`, `f1`–`f12`. Escape is never sent; it always closes the screen. Holding a key repeats it every **Key repeat (ms)** (Screen settings, 150 by default; 0 means a held key sends one event), and a script can tell a held key from a fresh press with `ctx.repeat`. Presses never pile up: a key arriving while the previous event is still running is dropped, so holding a key can't queue a backlog of moves.
+
+Both work in Preview too. They can only use Client actions or a client script, because they fire far too often for the server. For server work, have the script show a button the player clicks, or use a control event. Screens using them need Arcadia Studio runtime 1.6.0 or newer, which the editor bundles.
+
+## Sounds on events
+
+Choose **play_sound** as an action and a sound picker appears. Pick one of the project's sounds, click **Import…** to add a file right there, or type a Minecraft sound ID such as `minecraft:ui.button.click`. It plays whenever the event fires. Minecraft sounds only play in Minecraft.
+
+## Web and desktop events
+
+With [[advanced tools|Advanced-Tools]] a screen also has `input_pressed`, `input_released` and `animation_end`, and physics bodies have `collide`, `collide_stay` and `collide_end`, plus `trigger_enter`, `trigger_stay` and `trigger_exit` for [[triggers|Advanced-Tools]]. Stay events repeat every 250 ms. They run on the player's screen only.
 
 ## Client and Server
 

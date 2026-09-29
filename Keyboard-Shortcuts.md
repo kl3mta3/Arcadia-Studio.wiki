@@ -37,6 +37,8 @@ Shortcuts are saved for your Windows user, separately from projects. Arrow keys,
 | Group / Ungroup | Ctrl+G / Ctrl+Shift+G |
 | Attach to panel / Detach from panel | Ctrl+Shift+A / Ctrl+Shift+D |
 | Bring forward / Send backward | Ctrl+] / Ctrl+[ |
+| Bring to front / Send to back | Ctrl+Shift+] / Ctrl+Shift+[ |
+| Rename the selected control | F2 |
 | Lock / unlock selection | Ctrl+L |
 
 ### View
@@ -52,6 +54,11 @@ Shortcuts are saved for your Windows user, separately from projects. Arrow keys,
 | Preview | F5 |
 | Test in Minecraft | Ctrl+F5 |
 | Validate | F7 |
+
+### Help
+| Command | Default |
+| --- | --- |
+| User manual | F1 |
 
 Other commands (Recover, Export for KubeJS, Isolate group, Show grid, Snap to grid, Reset panel layout, Screen settings, Project settings, Import texture, MCP server, Script API, About) have no default shortcut, but you can add one.
 
@@ -75,4 +82,4 @@ In text boxes and the script editor, keys behave normally: Ctrl+A, Ctrl+C and Ct
 
 ## In the Minecraft test
 
-F6 opens your project, F7 closes it, F8 shows the test controls. Change these inside Minecraft under **Options → Controls → Key Binds → Wysicraft Test**.
+F6 opens your project, F7 closes it, F8 shows the test controls. Change these inside Minecraft under **Options → Controls → Key Binds → Arcadia Studio Test**.

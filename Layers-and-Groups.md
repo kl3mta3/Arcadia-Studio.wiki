@@ -15,14 +15,16 @@ Each row shows the control's type icon, Id and type. Controls inside a panel are
 Each row has two buttons on the right:
 
 - **Eye:** whether the control is shown when the screen opens (the same setting as **Visible**). Hidden rows are faded.
-- **Lock:** stops the control being clicked, dragged, box-selected or nudged on the canvas. You can still select it here and edit it in Properties. The lock is only an editor aid and has no effect in Minecraft. Shortcut: Ctrl+L.
+- **Lock:** stops the control being clicked, dragged, box-selected or nudged on the canvas. You can still select it here and edit it in Properties. The lock is only an editor aid and has no effect in Minecraft. Shortcut: Ctrl+L. Locking or unlocking a panel asks whether to do the same to everything attached inside it (tick **Don't ask me again** to keep your answer; **View → Ask again before locking items inside panels** brings the question back). You can still lock or unlock items inside one by one.
 
 On a group row, both buttons apply to every member.
 
 ## Reordering
 
 - **Drag rows** up or down. A blue line shows where they'll land. Selected rows move together, and dragging near the top or bottom edge scrolls the list.
-- Or use the **↑ Bring forward** / **↓ Send backward** buttons at the bottom of Layers (Ctrl+] and Ctrl+[).
+- Or use the buttons at the bottom of Layers: **Bring to front**, **↑ Bring forward**, **↓ Send backward** and **Send to back** (Ctrl+Shift+], Ctrl+], Ctrl+[ and Ctrl+Shift+[). Inside a group, front and back mean the front or back of that group; the control stays in its group.
+- **New group** (button at the bottom of Layers, or Edit → New empty group) makes an empty group, ready for layers to be dragged in.
+- **Double-click** a control in Layers (or press **F2**, or right-click → **Rename…**) to change its ID.
 - Dragging a panel's row carries everything inside it. Children always stay in front of their panel.
 
 ### Drag to put inside a panel

@@ -1,6 +1,6 @@
 # Align and distribute
 
-Select the controls, then use **Edit → Arrange** or **right-click → Arrange**.
+Select the controls, then use **Edit → Align** or **right-click → Align**. (Drawing order, such as Bring to front, is under **Arrange**.)
 
 | Command | Does |
 | --- | --- |
@@ -13,7 +13,7 @@ Each command is one Undo step. Nothing is resized or reordered, and exact positi
 
 ## Keep layer groups together
 
-This option at the bottom of the Arrange menu is on by default. A fully selected group counts as **one object** and keeps its internal layout. Turn it off to align the group's members individually. You can also isolate the group and select its members.
+This option at the bottom of the Align menu is on by default. A fully selected group counts as **one object** and keeps its internal layout. Turn it off to align the group's members individually. You can also isolate the group and select its members.
 
 A panel's children always move with it, whether or not they're selected.
 

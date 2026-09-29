@@ -2,15 +2,24 @@
 
 ## Limits
 
+These are Minecraft's limits. Projects made for web and desktop can go further; see [[Advanced tools|Advanced-Tools]].
+
 | Thing | Limit |
 | --- | --- |
-| Screens per project | 128 |
-| Controls per screen | 512 |
-| Screen size | 16–4096 GUI pixels each way |
+| Screens per project | 128 (web & desktop: 1000) |
+| Controls per screen | 512 (web & desktop: 16,000; Validate gives advice past 4,000) |
+| Screen size sent to players | 900 kB compressed (screens compress 20–70×, so even 500 controls fit easily). **Validate** reports a screen that is too big. |
+| Screen size | 16–4096 GUI pixels each way (web & desktop: 16384) |
+| Sounds | `.ogg` in Minecraft; `.mp3`, `.wav`, `.m4a` also in web and desktop apps; 32 MiB each |
 | Actions per event side | 64 |
-| Script size | 64 KiB each (only attached scripts are exported) |
+| Particle effects | 64 per project, 2000 particles alive per screen (50,000 where the browser has WebGL2) (web & desktop) |
+| Tilemaps | 512 columns, 512 rows and 65,536 cells each (web & desktop) |
+| State graphs | 64 per screen, 64 states each, 16 ways out of a state (web & desktop) |
+| Fonts | `.ttf`, `.otf`, `.woff2`, `.woff`, 8 MiB each (web & desktop) |
+| Script size | 256 KiB each (web & desktop: 1 MiB; only attached scripts are exported) |
 | Images | PNG, 8192 × 8192 px and 32 MiB each |
 | Project / export size | 256 MiB total, 2048 files |
+| Download size (web & desktop) | Advice, never a refusal: the Export dialog and **Validate** warn past 100 MB for a web game and 500 MB for a desktop app. See [[How big should a game be?|Web-and-Desktop-Apps#how-big-should-a-game-be]] |
 | Item List data | 128 rows, 4096 characters of JSON |
 | Row template | 64 controls |
 | Text input sent to the server | 1024 characters |
@@ -60,21 +69,21 @@ Click **Validate** and fix the errors listed in Output. Common causes: an action
 They've used up the per-player script time budget; it refills within seconds, and the server log mentions throttling. Make scripts lighter, or raise the event's cooldown.
 
 **My AI assistant can't connect.**
-The assistant must run on this computer and support MCP over HTTP. After restarting Wysicraft or the MCP server, copy the new configuration: the port and token change every time. See [[AI assistants (MCP)|MCP-and-AI-Assistants]].
+The assistant must run on this computer and support MCP over HTTP. After restarting Arcadia Studio or the MCP server, copy the new configuration: the port and token change every time. See [[AI assistants (MCP)|MCP-and-AI-Assistants]].
 
 **The editor crashed.**
-Reopen it and use **File → Recover unsaved project…**. A crash log is saved in `%LOCALAPPDATA%\Wysicraft\Logs`.
+Reopen it and use **File → Recover unsaved project…**. A crash log is saved in `%LOCALAPPDATA%\Arcadia Studio\Logs`.
 
 **The panels are in a mess.**
 **View → Reset panel layout**. It doesn't touch your project.
 
-## Where Wysicraft keeps things
+## Where Arcadia Studio keeps things
 
 | What | Where |
 | --- | --- |
-| Recovery drafts | `%LOCALAPPDATA%\Wysicraft\Recovery` |
-| Crash logs | `%LOCALAPPDATA%\Wysicraft\Logs` |
-| Panel layout | `%LOCALAPPDATA%\Wysicraft\workspace-layout-2.xml` |
-| Keyboard shortcuts | `%LOCALAPPDATA%\Wysicraft\keybindings.json` |
-| Minecraft test instance | `%LOCALAPPDATA%\Wysicraft\MinecraftTest\1.21.1` |
-| MCP exports | `%LOCALAPPDATA%\Wysicraft\McpExports` |
+| Recovery drafts | `%LOCALAPPDATA%\Arcadia Studio\Recovery` |
+| Crash logs | `%LOCALAPPDATA%\Arcadia Studio\Logs` |
+| Panel layout | `%LOCALAPPDATA%\Arcadia Studio\workspace-layout-2.xml` |
+| Keyboard shortcuts | `%LOCALAPPDATA%\Arcadia Studio\keybindings.json` |
+| Minecraft test instance | `%LOCALAPPDATA%\Arcadia Studio\MinecraftTest\1.21.1` |
+| MCP exports | `%LOCALAPPDATA%\Arcadia Studio\McpExports` |
