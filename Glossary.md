@@ -46,7 +46,7 @@ Tip: press **Ctrl+F** to search this page.
 
 **Addon API** · *Minecraft* — Java code other mods can call to open Arcadia Studio screens, change controls and add their own server actions (`WysicraftApi`). See [[Addon API|Addon-API]].
 
-**Advanced menu** · *App* — The menu with the web & desktop tools: Inputs, Input creator, Animations, State graphs, Shaders, Particle maker, Particles, Collider editor, Tile painter, Collision layers, and leaderboard pages. Hidden for Minecraft-only projects.
+**Advanced menu** · *App* — The menu with the web & desktop tools: Inputs, Input creator, Animations, State graphs, Shaders, Particle maker, Particles, Collider editor, Tile painter, Collision layers, leaderboard pages, and the speech tools (Create audio from text, Create text from audio, Speech settings). Hidden for Minecraft-only projects.
 
 **Advanced toolbox** · *App* — The **Advanced · web & desktop** section of the Toolbox (Advanced → Show / hide the Advanced toolbox): box, circle and polygon colliders, Camera, Particles and Tilemap.
 
@@ -276,6 +276,8 @@ Tip: press **Ctrl+F** to search this page.
 
 **F5 / Ctrl+F5 / F7** · *App* — Preview, Test in Minecraft, and Validate. See [[Keyboard shortcuts|Keyboard-Shortcuts]].
 
+**FFmpeg** · *Library* — A program that records, converts and edits video and sound. Arcadia Studio comes with it (an LGPL build) for recording your game and reading any audio or video file. See [[Speech and video|Speech-and-Video]].
+
 **Fill** · *Graphics* — A control's background colour or picture. **Fill enabled** turns it on or off. In the pixel editor, the Fill tool paints a whole area of one colour.
 
 **Fit game to window** · *App* — A Preview option (on by default) that scales the game to fill the Preview window. Only the view changes, not the game. See [[Preview]].
@@ -342,7 +344,9 @@ Tip: press **Ctrl+F** to search this page.
 
 **Hidden (itch.io)** · *Publishing* — **Start a new channel hidden**: its first upload isn't downloadable until you make it visible on itch.io.
 
-**Hitbox** · *Game* — The invisible shape used to decide when things touch, often simpler than the picture. Colliders are hitboxes.
+**Highlight (tutorial)** · *App* — The pulsing outline and caption an AI assistant puts over a part of the editor to show you where something is. Clicks pass through it; Escape clears it.
+
+**Highlight · *Game* — The invisible shape used to decide when things touch, often simpler than the picture. Colliders are hitboxes.
 
 **host.js** · *Web & desktop* — An editable file in a web export where you connect the game to your own code: what server actions and commands do outside Minecraft. It's kept when you export again. See [[Web and desktop apps|Web-and-Desktop-Apps]].
 
@@ -416,6 +420,8 @@ Tip: press **Ctrl+F** to search this page.
 
 **Kinematic body** · *Game* — A body moved by scripts or animations rather than physics; it pushes dynamic bodies out of the way.
 
+**Kokoro** · *Library* — The speech model Arcadia Studio uses to turn text into a voice, on your computer, with over 50 voices in nine languages. See [[Speech and video|Speech-and-Video]].
+
 **KubeJS** · *Minecraft* — A popular mod that lets modpack makers change Minecraft with JavaScript files. Arcadia Studio can run server scripts through it and export for it. See [[KubeJS integration|KubeJS-Integration]].
 
 ## L
@@ -433,6 +439,8 @@ Tip: press **Ctrl+F** to search this page.
 **Leaderboard** · *Publishing* — A ranked list of players' scores. Arcadia keeps one for a game by reading its variables; no code needed. See [[Publishing to Arcadia|Publishing-to-Arcadia]].
 
 **Leaderboard page** · *Publishing* — The page players see for a game's leaderboard on Arcadia. Design your own on the canvas (Advanced → **Create leaderboard**, **Open leaderboard…**, **Import leaderboard…**) with lists, a podium, rank boxes and more. See [[Leaderboard pages|Leaderboard-Pages]].
+
+**Leaderboard creator** · *Publishing* — The window **Create leaderboard…** and **Edit** open from Publish to Arcadia: the editor on one leaderboard page, in a window of its own. Closing it puts the page back into the project.
 
 **Leaderboard list** · *Publishing* — The leaderboard widget behind the **Top 10 panel** and **Top 100 (scrolling)** stamps: rows of rank, name and score.
 
@@ -504,6 +512,8 @@ Tip: press **Ctrl+F** to search this page.
 
 **Namespace** · *Minecraft* — The part before the colon in an ID, saying who it belongs to: `minecraft:diamond` or `myproject:click`.
 
+**Narration** · *App* — Spoken words over a tutorial or a video, in the assistant's voice. See [[Speech and video|Speech-and-Video]].
+
 **NAudio** · *Library* — The library Arcadia Studio uses to play, record and convert sound on Windows.
 
 **NeoForge** · *Minecraft* — The mod loader Arcadia Studio's screens run on (21.1.250 or newer for Minecraft 1.21.1).
@@ -542,7 +552,7 @@ Tip: press **Ctrl+F** to search this page.
 
 **Parent** · *App* — The panel a control sits inside. Its children move with it.
 
-**Particle maker** · *Game* — Advanced → **Particle maker…**: make sparks, explosions, smoke, rain and more from a preset or from nothing, with a live preview. A Particles control plays the effect.
+**Particle maker** · *Game* — Advanced → **Particle maker…**: make sparks, explosions, smoke, rain and more from a preset or from nothing, with a live preview. A Particles control plays the effect, a Pickup can burst it when it's collected, and **Export…** saves it to use in another project.
 
 **Particles** · *Game* — Many tiny moving pictures that together make effects like fire or snow. Advanced → **Particles…** lists the project's effects; the **Particles** control plays one (web & desktop).
 
@@ -604,6 +614,8 @@ Tip: press **Ctrl+F** to search this page.
 
 **Raycast** · *Game* — Checking what an imaginary straight line hits first (`ctx.physics.raycast`), used for line of sight, lasers and aiming.
 
+**Recording (video)** · *App* — Preview's **● Record** button, or an assistant's `video` tool: a video of the game with its sound, saved in Videos\Arcadia Studio. See [[Recording your game|Speech-and-Video#recording-your-game]].
+
 **Recovery** · *App* — See Autosave. File → **Recover unsaved project…**.
 
 **Render** · *Graphics* — To draw. The renderer is the part of an engine that draws.
@@ -621,6 +633,8 @@ Tip: press **Ctrl+F** to search this page.
 **Rhino** · *Library* — The JavaScript engine KubeJS runs on; a modpack needs it installed alongside KubeJS.
 
 **Rigidbody** · *Game* — A component that makes a control fall, collide and bounce: dynamic or kinematic, with bounce and friction.
+
+**Rotation** · *Web & desktop* — How far a control is turned clockwise about its centre, in degrees. A panel takes what is attached inside it along. See [[Advanced tools|Advanced-Tools]].
 
 **Row template** · *App* — A screen designed as one row, reused for every row of an Item List.
 
@@ -656,6 +670,10 @@ Tip: press **Ctrl+F** to search this page.
 
 **Scroll Panel** · *App* — A panel whose contents scroll with the mouse wheel when they're taller than it.
 
+**Scan (leaderboard)** · *Publishing* — The **Scan…** button in Publish to Arcadia: reads the game the way Arcadia does and suggests where the score comes from, when a run ends and extra columns. See [[Publishing to Arcadia|Publishing-to-Arcadia]].
+
+**Scale (control)** · *Web & desktop* — How big a control is drawn about its centre: 1 is its own size. A panel takes what is attached inside it along. See [[Advanced tools|Advanced-Tools]].
+
 **SDK** · *Computing* — "Software development kit": tools and code for building on a platform. Arcadia's leaderboard pages use its SDK (`/sdk/arcadia.js`).
 
 **Seek** · *Game* — A spawned object moving toward a target by itself (`ctx.ui.seek`).
@@ -682,7 +700,13 @@ Tip: press **Ctrl+F** to search this page.
 
 **Slot** · *Minecraft* — One square of an inventory that holds a stack of items. See Item Slots.
 
+**Smooth (pixel editor)** · *Graphics* — A pixel editor tool that softens jagged edges where you drag; **Smooth edges** does a whole layer or selection. See [[Pixel art and sprites|Pixel-Art-and-Sprites]].
+
+**Smooth pictures** · *Web & desktop* — A project setting that scales pictures smoothly, for illustrated art, instead of with hard pixel edges. Leave it off for pixel art.
+
 **Snap** · *App* — See Grid.
+
+**Soft brush** · *Graphics* — A pixel editor brush whose edge fades out, laying color over what's there for shading and blending. See [[Pixel art and sprites|Pixel-Art-and-Sprites]].
 
 **Solid (tile)** · *Game* — Tiles in a tilemap that bodies can't pass through, listed by number like `1,3,5-9`.
 
@@ -695,6 +719,10 @@ Tip: press **Ctrl+F** to search this page.
 **Source code** · *Computing* — The human-readable instructions a program is built from.
 
 **Spawn / despawn** · *Game* — Making a new copy of something while the game runs, and removing it.
+
+**Speech recognition** · *Computing* — Turning speech into text. Arcadia Studio uses Whisper for the microphone in Ask Agent and **Create text from audio…**. See [[Speech and video|Speech-and-Video]].
+
+**Speech settings** · *App* — Advanced → **Speech settings…**: the assistant's voice, speed and volume, the voice and recognition models, the language and the microphone.
 
 **Sprite** · *Graphics* — A 2D picture that moves or animates in a game: a character, an enemy, a coin. The **Sprite** control plays named clips from a sprite sheet. See [[Pixel art and sprites|Pixel-Art-and-Sprites]].
 
@@ -732,6 +760,8 @@ Tip: press **Ctrl+F** to search this page.
 
 **Text Box** · *App* — A control for typing one line of text.
 
+**Text to speech** · *Computing* — Turning text into a voice. Advanced → **Create audio from text…** makes speech you can listen to, save or add to the project. See [[Speech and video|Speech-and-Video]].
+
 **Texture** · *Graphics* — A picture used on something: a control's image, a skin, a tile sheet.
 
 **Texture Region** · *App* — A control showing part of a larger picture.
@@ -760,7 +790,9 @@ Tip: press **Ctrl+F** to search this page.
 
 **Trigger** · *Game* — A collider that doesn't block but reports when something enters, stays or leaves (`trigger_enter`, `trigger_stay`, `trigger_exit`): checkpoints, pickups, danger zones.
 
-**Typeface** · *Graphics* — See Font.
+**Tutorial window** · *App* — A step-by-step guide an AI assistant opens in the editor, with Back, Show me, Next, steps that tick themselves off, References and Save as a web page. See [[Tutorials from your assistant|MCP-and-AI-Assistants#tutorials-from-your-assistant]].
+
+**Tuple** · *Graphics* — See Font.
 
 ## U
 
@@ -802,6 +834,8 @@ Tip: press **Ctrl+F** to search this page.
 
 **Visible if / Enabled if** · *Scripting* — Conditions that show or enable a control depending on screen variables.
 
+**Voice (speech)** · *App* — Who an assistant or a spoken line sounds like: one of Kokoro's voices, or a mix of two. Chosen the first time you start MCP and in Speech settings.
+
 ## W
 
 **WAV** · *File* — An uncompressed sound format: exact but large. Web and desktop games can use it; Minecraft needs OGG.
@@ -814,11 +848,15 @@ Tip: press **Ctrl+F** to search this page.
 
 **WebView2** · *Library* — The Microsoft Edge part of Windows that shows web pages inside apps. Preview and exported Windows apps use it.
 
+**Whisper** · *Library* — The speech recognition model Arcadia Studio uses to turn speech into text, on your computer. Tiny comes with the app; larger ones are downloads in Speech settings.
+
 **Widget** · *Computing* — A small piece of interface, like a leaderboard list or podium.
 
 **Windows app** · *Web & desktop* — See App.
 
 **Workspace** · *App* — Arcadia Studio's window: menus, toolbar, panels and canvas. See [[The workspace|The-Workspace]].
+
+**Wrap text** · *Web & desktop* — A label or button setting that breaks text into several lines at the control's width instead of cutting it off.
 
 **Wysicraft** · *App* — Arcadia Studio's former name. Some internal names and file types keep it.
 

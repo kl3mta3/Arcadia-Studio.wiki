@@ -8,7 +8,7 @@ A leaderboard page is never part of the game itself. It isn't in Minecraft packs
 
 - **Advanced → Create leaderboard** opens a new page with a starter layout: the game's title, period tabs, the top 3 on a podium, the top 10, the player's own rank and the number of players. Change anything, or delete it and start from the pieces.
 - **Advanced → Open leaderboard…** opens one you made before; **Back to screen** (on the green bar) returns to the game.
-- **Publish to Arcadia** has **Create leaderboard…** too, next to the leaderboard settings.
+- **Publish to Arcadia** has **Create leaderboard…** too, next to the leaderboard settings. From there the page opens in the **leaderboard creator**: the same canvas, Toolbox, Layers and Properties in a window of its own, with only the Edit and View menus, Preview and a **Done** button. Design the page, then close the window (or press Done): the page goes into your project as one Undo step and is chosen in the publish window. **Edit** there opens a page the same way.
 
 While a page is open the toolbox shows what a page can hold, and the canvas shows it with sample players. Layers, groups, align and distribute, copy and paste and Undo all work as on a screen.
 
@@ -58,6 +58,6 @@ Inside the project a page is saved as `leaderboards/<id>.lb`. Its pictures are t
 
 In **Publish to Arcadia**, **Leaderboard page** chooses what players see: the arcade's standard board, one of your pages, or an imported page. A project with a page uses its first one unless you choose otherwise. The page needs **Keep a leaderboard** on (it has nothing to show without it), and Check warns if it's off.
 
-The page reads the board only through Arcadia and loads nothing from other websites, which the arcade requires. It asks for the top 100 once and every widget takes what it needs, so every widget agrees and the page stays quick.
+The page reads the board only through Arcadia and loads nothing from other websites. An imported page may load fonts from Google Fonts, Bunny Fonts, Adobe Fonts or Font Awesome's CSS, and files from the arcade itself. Anything else, including script sites such as jsDelivr, unpkg, cdnjs and Font Awesome kits, is refused before publishing: put it in the page instead. It asks for the top 100 once and every widget takes what it needs, so every widget agrees and the page stays quick.
 
 An [[AI assistant|MCP-and-AI-Assistants]] can make and change leaderboard pages too.
